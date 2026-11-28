@@ -4,7 +4,8 @@ An AI legal document explainer that hides personal details before any AI sees th
 
 - **Redaction on your device:** NRIC/FIN, phone numbers, emails, card or account numbers, and some address and name patterns. You can add your own words to hide, and edit the result.
 - **Three document types:** internship, job or phone plan; tenancy agreement; letter or form.
-- **Four languages:** English, Chinese, Malay and Tamil.
+- **Four languages:** English, Chinese, Malay and Tamil, including headings and risk labels.
+- **Works across screens:** laptop, tablet and phone layouts, with dark mode.
 - **Source check:** each point quotes the document, and the app warns you when the quote is not found.
 
 ## Running it
