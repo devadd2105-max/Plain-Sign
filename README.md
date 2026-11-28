@@ -21,3 +21,9 @@ Open `index.html` in a browser. Redaction works there. **AI explanations only wo
 - Redaction can miss things, especially names and addresses. Check the text before sending it.
 - Reads pasted text and `.txt` files only.
 - Explanations can be wrong. This is not legal advice.
+
+## Review and sources
+
+- Line-by-line review: each line gets a verdict, and absent protections are listed. It can still miss problems.
+- Built-in examples show the output without live AI.
+- Legal pointers come only from a fixed list of Singapore government pages in `index.html` (`SOURCES`), checked on 28 Nov 2026. Recheck them before relying on them.
