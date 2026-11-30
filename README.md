@@ -27,3 +27,5 @@ Open `index.html` in a browser. Redaction works there. **AI explanations only wo
 - Line-by-line review: each line gets a verdict, and absent protections are listed. It can still miss problems.
 - Built-in examples show the output without live AI.
 - Legal pointers come only from a fixed list of Singapore government pages in `index.html` (`SOURCES`), checked on 28 Nov 2026. Recheck them before relying on them.
+- Names written just before a role in brackets are hidden. Other unlabelled names may be missed.
+- Browser extensions can read pasted text before it is hidden; the page can only ask some of them not to.
