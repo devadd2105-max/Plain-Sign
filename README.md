@@ -10,7 +10,7 @@ An AI legal document explainer that hides personal details before any AI sees th
 
 ## Running it
 
-Open `index.html` in a browser. Redaction works there. **AI explanations only work when the page is published as a Claude artifact.** Hosting it elsewhere needs a backend that holds the AI API key. Never put the key in the page.
+Open `index.html` in a browser. Redaction works there. **AI explanations only work when the page is published as a hosted artifact.** Hosting it elsewhere needs a backend that holds the AI API key. Never put the key in the page.
 
 ## Test
 
