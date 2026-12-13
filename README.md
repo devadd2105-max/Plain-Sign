@@ -1,5 +1,7 @@
 # PlainSign
 
+**Live:** [devadd2105-max.github.io/Plain-Sign/](https://devadd2105-max.github.io/Plain-Sign/)
+
 An AI legal document explainer that hides personal details before any AI sees the document.
 
 - **Redaction on your device:** NRIC/FIN, phone numbers, emails, card, account, passport and vehicle numbers, dates of birth, and some address and name patterns. You can add your own words to hide, and edit the result.
